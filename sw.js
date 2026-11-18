@@ -6,7 +6,7 @@
  *  l'ancien contenu en cache, et tu n'as aucun moyen de le voir.
  * ════════════════════════════════════════════════════════════════════
  */
-const VERSION = 'v1';
+const VERSION = 'v2';
 
 const CACHE = `numerologie-${VERSION}`;
 
